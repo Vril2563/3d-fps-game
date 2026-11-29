@@ -2,3 +2,4 @@
 * text=auto
 S1-2024-FPSPlatformer.zip filter=lfs diff=lfs merge=lfs -text
 InMyMindPlaythrough.mp4 filter=lfs diff=lfs merge=lfs -text
+FPSPlatformer.zip filter=lfs diff=lfs merge=lfs -text
